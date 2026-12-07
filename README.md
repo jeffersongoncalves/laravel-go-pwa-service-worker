@@ -2,6 +2,10 @@
 
 # Laravel Go PWA Service Worker
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-pwa-service-worker?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-pwa-service-worker/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-pwa-service-worker?style=flat-square)](LICENSE.md)
+
 A service worker for [Laravel for Go](https://go.laravel.com) PWAs, served at `/sw.js`:
 
 - the cache version follows the Vite build manifest hash, so each asset rebuild busts the cache without editing the worker;
